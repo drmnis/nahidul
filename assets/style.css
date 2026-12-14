@@ -1,0 +1,83 @@
+/* Dr. Md. Nahidul Islam - site styles */
+*{box-sizing:border-box}
+body{margin:0;font-family:"Open Sans","Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.6;color:#333;background:#fff}
+a{color:#1e5aa8}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* header */
+.hdr{background:linear-gradient(90deg,#062a4f 0%,#0b3d6e 55%,#164f8c 100%);color:#fff}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 20px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none}
+.logo img{height:80px;width:auto}
+.logo b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:19px}
+.logo small{display:block;font-size:13px;opacity:.9}
+.menu{display:flex;flex-wrap:wrap;gap:2px}
+.menu a{color:#fff;text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:14.5px;padding:8px 11px;border-radius:4px}
+.menu a:hover,.menu a.on{background:#062a4f}
+.band{background:linear-gradient(90deg,#1e5aa8 0%,#2f74c4 60%,#4a90d9 100%);border-bottom:3px solid #a6ce39}
+.band h1{margin:0;padding:24px 0;color:#fff;font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700}
+
+/* two columns */
+.mrow{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:space-between;gap:3%;padding-top:24px;padding-bottom:40px}
+.side{order:-1;width:31%;background:#0b3d6e;border-radius:16px;padding:24px 20px;color:#fff;box-shadow:0 4px 14px #b9c8d8}
+.content{width:66%}
+@media (max-width:860px){.side,.content{width:100%}.side{order:2;margin-top:24px}}
+
+/* badge */
+.badge{color:#fff}
+.bhead{text-align:center}
+.bphoto{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:4px solid #fff;display:block;margin:0 auto}
+.brank{margin:14px 0 2px;font-size:12px;letter-spacing:1.5px;color:#cfe0f2}
+.bname{font-size:22px;font-weight:700;line-height:1.25}
+.bdot{border-top:2px dotted #7f9fc2;margin:14px 0}
+.borcid{display:flex;gap:10px;align-items:center}
+.oid{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:#a6ce39;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.badge a{color:#fff}
+.brow{display:flex;gap:12px;align-items:flex-start;margin:0 0 12px;font-size:14px;line-height:1.45}
+.brow>div{padding-top:5px}
+.bic{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#24578a;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+.soft{color:#dbe8f5}
+.blink{display:flex;gap:12px;align-items:center;margin:0 0 10px}
+.blink a{font-size:14px;font-weight:600}
+.blink-ic{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#fff;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}
+.blink-ic img{width:20px;height:20px;object-fit:contain}
+.blink-ic.wos{color:#5e33bf;font-weight:800;font-size:11px}
+.side .widget{border-top:2px dotted #7f9fc2;padding-top:16px;margin-top:16px}
+.side .widget-title{color:#cfe0f2;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin:0 0 8px}
+.side .widget img{border-radius:8px}
+.side .widget a{color:#fff}
+
+/* content */
+.content h2{color:#0f2f5c;font-size:22px;margin:28px 0 14px;padding:0 0 6px;border-bottom:3px solid #1e5aa8;font-family:Georgia,"Times New Roman",serif}
+.content h2.sech{margin:26px 0 12px;padding:0;color:#0b3d6e;font-size:17px;font-weight:700;letter-spacing:1px;text-transform:uppercase;border:0;font-family:inherit}
+.content h2.sech span{font-size:13px;font-weight:400;color:#6b7280;letter-spacing:0;text-transform:none}
+.titlebar{background:#1e5aa8;color:#fff;text-align:center;font-family:Georgia,"Times New Roman",serif;font-size:22px;font-weight:700;padding:8px;border-radius:8px;margin:0 0 14px}
+.sumbox{margin:0 0 14px;padding:12px 14px;border:1px solid #dbe5f2;border-radius:8px;background:#f3f7fc}
+.sumbox span{display:inline-block;margin:0 18px 4px 0}
+.sumbox strong{font-size:20px;color:#1e5aa8}
+.sumnote{font-size:13px;color:#555;margin-top:6px}
+#pub-tools{margin:0 0 16px;padding:12px 14px;background:#f3f7fc;border:1px solid #dbe5f2;border-radius:10px;font-size:13px;color:#555}
+.pending{padding:20px;background:#f3f7fc;border:1px dashed #9fb6d3;border-radius:10px;color:#3a5a80}
+
+/* fingerprint */
+.nfp-wrap{margin:4px 0 26px}
+.nfp-head{display:flex;align-items:center;gap:12px;font-size:26px;color:#2b2b2b;margin:0 0 6px}
+.nfp-icon{flex:0 0 30px;width:30px;height:30px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20fill%3D'%238a939e'%20d%3D'M17.81%204.47c-.08%200-.16-.02-.23-.06C15.66%203.42%2014%203%2012.01%203c-1.98%200-3.86.47-5.57%201.41-.24.13-.54.04-.68-.2-.13-.24-.04-.55.2-.68C7.82%202.52%209.86%202%2012.01%202c2.13%200%203.99.47%206.03%201.52.25.13.34.43.21.67-.09.18-.26.28-.44.28zM3.5%209.72c-.1%200-.2-.03-.29-.09-.23-.16-.28-.47-.12-.7.99-1.4%202.25-2.5%203.75-3.27C9.98%204.04%2014%204.03%2017.15%205.65c1.5.77%202.76%201.86%203.75%203.25.16.22.11.54-.12.7-.23.16-.54.11-.7-.12-.9-1.26-2.04-2.25-3.39-2.94-2.87-1.47-6.54-1.47-9.4.01-1.36.7-2.5%201.7-3.4%202.96-.08.14-.23.21-.39.21zm6.25%2012.07c-.13%200-.26-.05-.35-.15-.87-.87-1.34-1.43-2.01-2.64-.69-1.23-1.05-2.73-1.05-4.34%200-2.97%202.54-5.39%205.66-5.39s5.66%202.42%205.66%205.39c0%20.28-.22.5-.5.5s-.5-.22-.5-.5c0-2.42-2.09-4.39-4.66-4.39-2.57%200-4.66%201.97-4.66%204.39%200%201.44.32%202.77.93%203.85.64%201.15%201.08%201.64%201.85%202.42.19.2.19.51%200%20.71-.11.1-.24.15-.37.15zm7.17-1.85c-1.19%200-2.24-.3-3.1-.89-1.49-1.01-2.38-2.65-2.38-4.39%200-.28.22-.5.5-.5s.5.22.5.5c0%201.41.72%202.74%201.94%203.56.71.48%201.54.71%202.54.71.24%200%20.64-.03%201.04-.1.27-.05.53.13.58.41.05.27-.13.53-.41.58-.57.11-1.07.12-1.21.12zM14.91%2022c-.04%200-.09-.01-.13-.02-1.59-.44-2.63-1.03-3.72-2.1-1.4-1.39-2.17-3.24-2.17-5.22%200-1.62%201.38-2.94%203.08-2.94%201.7%200%203.08%201.32%203.08%202.94%200%201.07.93%201.94%202.08%201.94s2.08-.87%202.08-1.94c0-3.77-3.25-6.83-7.25-6.83-2.84%200-5.44%201.58-6.61%204.03-.39.81-.59%201.76-.59%202.8%200%20.78.07%202.01.67%203.61.1.26-.03.55-.29.64-.26.1-.55-.04-.64-.29-.49-1.31-.73-2.61-.73-3.96%200-1.2.23-2.29.68-3.24%201.33-2.79%204.28-4.6%207.51-4.6%204.55%200%208.25%203.51%208.25%207.83%200%201.62-1.38%202.94-3.08%202.94s-3.08-1.32-3.08-2.94c0-1.07-.93-1.94-2.08-1.94s-2.08.87-2.08%201.94c0%201.71.66%203.31%201.87%204.51.95.94%201.86%201.46%203.27%201.85.27.07.42.35.35.61-.05.23-.26.38-.47.38z'%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
+.nfp-desc{color:#555;font-size:14px;line-height:1.5;margin:0 0 14px}
+.nfp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:12px}
+.nfp-card{display:flex;align-items:center;gap:12px;border:1px solid #d6dbe3;border-radius:4px;padding:10px 14px;background:#fff;min-height:52px}
+.nfp-d{flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:conic-gradient(#0b3d6e calc(var(--p) * 1%),#e3e6ea 0);-webkit-mask:radial-gradient(circle,transparent 8px,#000 9px);mask:radial-gradient(circle,transparent 8px,#000 9px)}
+.nfp-1{--p:12.5}.nfp-2{--p:25}.nfp-3{--p:37.5}.nfp-4{--p:50}.nfp-5{--p:62.5}.nfp-6{--p:75}.nfp-7{--p:87.5}.nfp-8{--p:100}
+.nfp-t{font-size:15px;color:#222;line-height:1.3}
+.nfp-c{font-size:13px;color:#6b7280;margin-top:2px}
+
+/* footer */
+.ftr{background:#062a4f;color:#cfe0f2;font-size:13px;padding:16px 0}
+
+.side .widget:first-child{border-top:0;padding-top:0;margin-top:0}
+.cycloneslider{position:relative;overflow:hidden;border-radius:8px}
+.cycloneslider .cycloneslider-slide{display:none}
+.cycloneslider .cycloneslider-slide.on{display:block}
+.cycloneslider .cycloneslider-slide img{width:100%;height:auto;display:block}
+.cycloneslider .cycloneslider-pager,.cycloneslider .cycloneslider-prev,.cycloneslider .cycloneslider-next{display:none}
